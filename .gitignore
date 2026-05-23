@@ -10,8 +10,6 @@ dist/
 **/zombienet/zombienet
 /pallet-ismp/evm/solidity/out
 /pallet-ismp/evm/solidity/cache
-.env*
-.vscode
 .cursor
 
 evm/out/
@@ -51,8 +49,6 @@ evm/subgraph/generated
 .fleet
 
 # ignore user vscode sttings
-.vscode/*
-.env
 .uuid
 .claude
 
@@ -67,3 +63,8 @@ parachain/simtests/hyperbridge-main-binary
 **/config.example.toml
 evm/script/UpdateConsensusClient.s.sol
 evm/script/update-consensus-client.sh
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
