@@ -18,7 +18,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "node init && forge build --contracts contracts/ --skip test --skip script",
+    "build": "node initiate && forge build --contracts contracts/ --skip test --skip script",
     "format": "forge fmt contracts/",
     "format:check": "forge fmt --check contracts/"
   },

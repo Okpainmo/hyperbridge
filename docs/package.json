@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "node init && next build && next-sitemap",
-    "dev": "node init && next dev --port=4020",
-    "start": "node init && next start",
+    "build": "node initiate && next build && next-sitemap",
+    "dev": "node initiate && next dev --port=4020",
+    "start": "node initiate && next start",
     "types:check": "fumadocs-mdx && tsc --noEmit",
     "postinstall": "fumadocs-mdx",
     "lint": "biome check",

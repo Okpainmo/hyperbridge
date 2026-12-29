@@ -7,7 +7,7 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "node init && pnpm --filter=\"@hyperbridge/sdk\" build && pnpm --filter=\"@hyperbridge/indexer\" build && pnpm --filter=\"@hyperbridge/simplex\" build",
+    "build": "node initiate && pnpm --filter=\"@hyperbridge/sdk\" build && pnpm --filter=\"@hyperbridge/indexer\" build && pnpm --filter=\"@hyperbridge/simplex\" build",
     "test": "pnpm --filter=\"*\" test",
     "lint": "pnpm --filter=\"*\" lint",
     "format": "pnpm --filter=\"*\" format",

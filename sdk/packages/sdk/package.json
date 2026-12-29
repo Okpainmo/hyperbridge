@@ -44,9 +44,9 @@
   "license": "Apache-2.0",
   "author": "Polytope Labs",
   "scripts": {
-    "build": "node init && pnpm run build:browser && pnpm run build:node",
-    "build:node": "node init && tsup --config tsup-node.config.ts",
-    "build:browser": "node init && tsup --config tsup-browser.config.ts",
+    "build": "node initiate && pnpm run build:browser && pnpm run build:node",
+    "build:node": "node initiate && tsup --config tsup-node.config.ts",
+    "build:browser": "node initiate && tsup --config tsup-browser.config.ts",
     "prepublishOnly": "npm run build",
     "test": "npm run test:concurrent && npm run test:sequence",
     "test:file": "vitest --watch=false --maxConcurrency=1",
